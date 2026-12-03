@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local settings and logs
+hotkey.json
+*.log
+
+# Secrets
+.env
+Keys/
+sk.py
+
+# OS / editor
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
