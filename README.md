@@ -57,7 +57,7 @@ Requirements: Windows 10 or 11, Python 3.10+, Node.js and a Claude Pro or Max su
 2. Open a terminal in your user folder, run `claude` once and accept the "trust this folder" prompt. Then type `/exit`.
 3. Clone this repo and install the Python packages:
    ```
-   git clone https://github.com/Lionvangs/claude-tray-agent.git
+   git clone https://github.com/Leo-deSwardt/claude-tray-agent.git
    cd claude-tray-agent
    python -m venv .venv
    .venv\Scripts\pip install -r requirements.txt
