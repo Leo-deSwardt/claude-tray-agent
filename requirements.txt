@@ -1,0 +1,7 @@
+pystray
+pillow
+pywebview
+keyboard
+faster-whisper
+numpy
+pywin32
